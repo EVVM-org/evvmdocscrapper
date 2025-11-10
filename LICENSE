@@ -1,0 +1,89 @@
+EVVM Noncommercial License v1.0
+
+SPDX-Identifier: EVVM-NONCOMMERCIAL-1.0
+
+This license is based on the PolyForm Noncommercial License 1.0.0, with additional share-alike requirements.
+
+Licensor: MATE Labs Inc., a Delaware corporation
+
+## Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose. However, you may only distribute the software according to Distribution License and make changes according to Changes License.
+
+## Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software. Your license to distribute covers distributing the software with changes and new code added, but for that, you must comply with Changes License.
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms, as well as the following notice:
+
+This software is licensed under the EVVM Noncommercial License v1.0. Commercial use requires a separate commercial license. Contact g@evvm.org for commercial licensing.
+
+## Changes License
+
+The licensor grants you an additional copyright license to make changes to the software. You must publicly release any modifications or derivative works under this same License within 90 days of creation or distribution. "Publicly released" means making the source code freely accessible on a platform such as GitHub, with clear attribution to the original work.
+
+## Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else. These terms do not imply any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, all your licenses for the software granted under these terms end immediately.
+
+## Violations
+
+If you violate any of these terms, or do anything with the software that is not covered by your licenses, all your licenses end immediately. However, if you take all practical steps to comply within 32 days of discovering the violation, your licenses will be reinstated retroactively.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+
+## Permitted Purposes
+
+### Noncommercial Purposes
+
+Use of the software for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application.
+
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution.
+
+### Commercial Use Prohibited
+
+**Commercial use of this software requires a separate commercial license.** For commercial licensing inquiries, contact: g@evvm.org
+
+Commercial purposes include, but are not limited to:
+
+- Use by a for-profit business or organization
+- Use that results in financial gain or compensation
+- Incorporation into a commercial product or service
+- Use to provide services to third parties for a fee
+
+## Definitions
+
+The "licensor" is MATE Labs Inc., and the "software" is the software the licensor makes available under these terms.
+
+"You" refers to the individual or entity agreeing to these terms.
+
+"Your company" is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.
+
+A "change" is any addition, deletion, or modification to the software.
+
+To "distribute" means to provide a copy to someone else.
+
+---
+
+For the complete and legally binding version, please visit:
+https://www.evvm.info/docs/EVVMNoncommercialLicense
